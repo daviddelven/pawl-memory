@@ -1,0 +1,11 @@
+{
+  "memory_dir": "~/pawl-memory",
+  "machine": "desktop",
+  "model": "haiku",
+  "domains": {
+    "terminal": ["bash", "powershell", "tmux"],
+    "python": ["python", "pytest"],
+    "my-project": ["myproject"],
+    "other": []
+  }
+}
