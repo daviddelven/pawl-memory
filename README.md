@@ -1,3 +1,5 @@
+![PAWL, Personal Agent Work and Learning. The crossbar of the A is an orange pawl that rests in ratchet teeth cut into the W](docs/assets/banner.jpg)
+
 # PAWL: Personal Agent Work and Learning
 
 Personal, file-based memory for Claude Code. Hooks write short Markdown notes about what a session learned and what it left pending, and the next session starts with an index of them. Python standard library only, no server, no API key.
